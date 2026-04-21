@@ -9,9 +9,8 @@ from Conta import Conta
 
 
 c1 = Cliente("João", "2322423-3232")
+conta = Conta(c1.get_nome(), 6565, 0)
 
-print(c1)
-print(c1.nome, " e ", c1.telefone)
-conta = Conta(c1.nome, 6565, 0)
-
-print(conta.titular, " Numero: ", conta.numero, "Seu Saldo: ", conta.saldo)
+conta.deposita(100)
+conta.saque(60)
+conta.extrato()
